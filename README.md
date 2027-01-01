@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0022-generate-parentheses) |
+| [0044-wildcard-matching](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0044-wildcard-matching) |
 | [0064-minimum-path-sum](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0064-minimum-path-sum) |
 | [0264-ugly-number-ii](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0279-perfect-squares) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0022-generate-parentheses) |
+| [0044-wildcard-matching](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0049-group-anagrams) |
 | [0126-word-ladder-ii](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0127-word-ladder) |
@@ -468,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0044-wildcard-matching) |
 | [0486-predict-the-winner](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0486-predict-the-winner) |
 ## Sliding Window
 |  |
@@ -477,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0044-wildcard-matching) |
 | [0134-gas-station](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0134-gas-station) |
 | [0678-valid-parenthesis-string](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0921-minimum-add-to-make-parentheses-valid) |
