@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0049-group-anagrams) |
 | [0059-spiral-matrix-ii](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0064-minimum-path-sum) |
+| [0068-text-justification](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0068-text-justification) |
 | [0130-surrounded-regions](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0134-gas-station) |
 | [0228-summary-ranges](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0228-summary-ranges) |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0058-length-of-last-word) |
+| [0068-text-justification](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0068-text-justification) |
 | [0126-word-ladder-ii](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0151-reverse-words-in-a-string) |
@@ -399,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0059-spiral-matrix-ii) |
+| [0068-text-justification](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/0068-text-justification) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/3498-reverse-degree-of-a-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AayushBadoni18/Aayush-Does-Leet/tree/master/3867-sum-of-gcd-of-formed-pairs) |
